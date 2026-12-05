@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.3] - 2026-12-05
+
+### Changed
+
+- Bump shared MaksIT library dependencies; patch release.
+
+
 ## [1.3.2] - 2026-10-27
 
 ### Changed
@@ -34,7 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- **Default `ApiVersion`**: `v5.4.0` (libpod path). Docker-compat `v1.41` is not used — network endpoints reject it.
+- **Default `ApiVersion`**: `v5.4.0` (libpod path). Docker-compat `v1.41` is not used - network endpoints reject it.
 - **Manifests (libpod v4+)**: create via `POST /libpod/manifests/{name}`; add via `PUT` modify body; push via `POST .../registry/{destination}` (replaces deprecated v3 `/create`, `/add`, `/push`).
 - **Pod stats**: `GetPodsStatsAsync` returns `List<PodStatsDto>` (libpod array), not a dictionary wrapper.
 
@@ -151,4 +158,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Exec operations: create, start, inspect.
 - Image operations: pull, tag.
 - NuGet packaging (`.nuspec`, `Release-NuGetPackage` scripts) and README.
+
 

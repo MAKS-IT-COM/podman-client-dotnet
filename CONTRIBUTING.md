@@ -74,7 +74,7 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-Unauthenticated TCP API is lab-only — restrict firewall to your developer machine when possible.
+Unauthenticated TCP API is lab-only - restrict firewall to your developer machine when possible.
 
 #### 2. Run E2E from Windows
 
@@ -92,11 +92,11 @@ Scenarios cover system, images, containers, exec, volumes, networks, pods, build
 
 #### Troubleshooting
 
-1. **Pull fails** — VM cannot reach a registry; pre-pull `alpine:latest` on the VM.
-2. **Container create/start fails** — confirm `podman run --rm alpine:latest echo ok` as the same user running `system service`.
-3. **Attach/exec session failures** — hijack opens a second TCP connection to the same host:port; allow it in the firewall; do not put the API behind a proxy that strips `Upgrade: tcp`.
-4. **pwsh / .NET 10** — binary module requires PowerShell hosted on .NET 10.
-5. **`version is not supported` on networks** — use libpod path `v4.0.0+` (default `v5.4.0`), not Docker-compat `v1.41`.
+1. **Pull fails** - VM cannot reach a registry; pre-pull `alpine:latest` on the VM.
+2. **Container create/start fails** - confirm `podman run --rm alpine:latest echo ok` as the same user running `system service`.
+3. **Attach/exec session failures** - hijack opens a second TCP connection to the same host:port; allow it in the firewall; do not put the API behind a proxy that strips `Upgrade: tcp`.
+4. **pwsh / .NET 10** - binary module requires PowerShell hosted on .NET 10.
+5. **`version is not supported` on networks** - use libpod path `v4.0.0+` (default `v5.4.0`), not Docker-compat `v1.41`.
 
 ### PowerShell module
 
@@ -123,7 +123,7 @@ Types: `(feature):`, `(bugfix):`, `(refactor):`, `(perf):`, `(test):`, `(docs):`
 - **.NET 10**, nullable reference types, implicit usings.
 - **Root namespace**: `MaksIT.$(MSBuildProjectName)` in `PodmanClientDotNet.csproj`; omit `namespace` when it matches the root (client partials, abstractions).
 - **MaksIT.Results** for API outcomes; **System.Text.Json** source generation via `PodmanJsonContext` for JSON serialization (AOT/trim-safe).
-- File-scoped namespaces and same-line braces; **Models/** use nullable reference types (`string?`, `List<T>?`, …) for optional JSON fields.
+- File-scoped namespaces and same-line braces; **Models/** use nullable reference types (`string?`, `List<T>?`, ...) for optional JSON fields.
 - XML documentation on public types (DTOs, interfaces, entry types). Method-level docs on large interfaces are optional (`CS1591` suppressed).
 
 ## Pull requests

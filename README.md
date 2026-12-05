@@ -1,5 +1,8 @@
 # PodmanClient.DotNet
 
+[![NuGet](https://img.shields.io/nuget/v/PodmanClient.DotNet)](https://www.nuget.org/packages/PodmanClient.DotNet)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE.md)
+
 ![Line Coverage](https://img.shields.io/badge/Line%20Coverage-0%25-red)
 ![Branch Coverage](https://img.shields.io/badge/Branch%20Coverage-0%25-red)
 ![Method Coverage](https://img.shields.io/badge/Method%20Coverage-0%25-red)
@@ -139,7 +142,7 @@ await session.WriteStdinAsync("input"u8.ToArray());
 await session.CloseWriteAsync();
 ```
 
-Exec hijack: `CreateExecAsync` → `StartExecSessionAsync(execId, tty: false)`.
+Exec hijack: `CreateExecAsync` -> `StartExecSessionAsync(execId, tty: false)`.
 
 Pull/build progress (NDJSON): `PullImageWithProgressAsync` / `BuildImageWithProgressAsync` return `IPodmanProgressSession<T>`; enumerate with `await foreach (var line in session.ReadProgressAsync())`.
 
@@ -152,11 +155,11 @@ Register with `AddPodmanClient` or construct `PodmanClient` manually. Methods re
 | Interface | Coverage |
 |-----------|----------|
 | `IPodmanSystemClient` | ping, version, info, events, disk usage, system prune |
-| `IPodmanContainersClient` | create, list, inspect, lifecycle, logs, stats, archive, attach, commit, checkpoint, prune, … |
-| `IPodmanImagesClient` | pull, push, list, inspect, tag, untag, search, load, import, export, prune, … |
+| `IPodmanContainersClient` | create, list, inspect, lifecycle, logs, stats, archive, attach, commit, checkpoint, prune, ... |
+| `IPodmanImagesClient` | pull, push, list, inspect, tag, untag, search, load, import, export, prune, ... |
 | `IPodmanVolumesClient` | create, list, inspect, delete, prune |
 | `IPodmanNetworksClient` | create, list, inspect, delete, connect, disconnect |
-| `IPodmanPodsClient` | create, list, inspect, lifecycle, stats, prune, … |
+| `IPodmanPodsClient` | create, list, inspect, lifecycle, stats, prune, ... |
 | `IPodmanExecClient` | create, start, resize, inspect |
 | `IPodmanBuildClient` | `BuildImageAsync` |
 | `IPodmanManifestsClient` | create, inspect, add, push, delete |
@@ -166,7 +169,7 @@ API responses are typed under `Dtos/` (for example `ContainerInspectDto`, `Image
 
 ## PowerShell module
 
-Binary module wrapping the full `IPodmanClient` surface — see [src/PodmanClient.PowerShell/README.md](src/PodmanClient.PowerShell/README.md).
+Binary module wrapping the full `IPodmanClient` surface - see [src/PodmanClient.PowerShell/README.md](src/PodmanClient.PowerShell/README.md).
 
 ```powershell
 dotnet build src/PodmanClient.PowerShell/PodmanClient.PowerShell.csproj
