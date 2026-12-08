@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.5] - 2026-12-08
+
+### Changed
+
+- Sync RepoUtils 2.0 catalog schema (secretProviders, registry catalogs, BGP subnet+hostOctet).
+
+
 ## [1.3.4] - 2026-12-05
 
 ### Changed
@@ -165,6 +172,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Exec operations: create, start, inspect.
 - Image operations: pull, tag.
 - NuGet packaging (`.nuspec`, `Release-NuGetPackage` scripts) and README.
+
 
 
 

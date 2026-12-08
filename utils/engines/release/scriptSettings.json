@@ -2,8 +2,23 @@
   "$schema": "https://json-schema.org/draft-07/schema",
   "title": "Release Package Script Settings",
   "description": "Invoke-ReleasePackage.ps1 plugin settings for PodmanClient.DotNet.",
-  "repoUtilsSecretsShared": "RepoUtilsSecretsShared",
-  "repoUtilsSecrets": "RepoUtilsSecrets",
+  "secretProviders": {
+    "secretScope": {
+      "organization": "MAKS-IT-COM",
+      "sharedApplication": "Shared",
+      "application": "podman-client-dotnet"
+    },
+    "providers": {
+      "Vault": {
+        "url": "http://172.16.0.14",
+        "apiKeyEnv": "MAKSIT_VAULT"
+      },
+      "EnvVars": {
+        "sharedEnv": "RepoUtilsSecretsShared",
+        "overlayEnv": "RepoUtilsSecrets"
+      }
+    }
+  },
   "plugins": [
     {
       "name": "DotNetReleaseVersion",
@@ -63,6 +78,7 @@
       "name": "GitHub",
       "stageLabel": "release",
       "enabled": true,
+      "secretProvider": "EnvVars",
       "githubSecret": "GitClone",
       "repository": "https://github.com/MAKS-IT-COM/podman-client-dotnet",
       "releaseNotesFile": "..\\..\\..\\CHANGELOG.md",
@@ -81,7 +97,5 @@
     }
   ]
 }
-
-
 
 
