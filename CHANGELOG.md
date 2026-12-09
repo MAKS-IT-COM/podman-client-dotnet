@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.6] - 2026-12-09
+
+### Changed
+
+- Single version carrier layout; strip secondary Version stamps and keep Chart/.env placeholders.
+
+
 ## [1.3.5] - 2026-12-08
 
 ### Changed
@@ -172,6 +179,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Exec operations: create, start, inspect.
 - Image operations: pull, tag.
 - NuGet packaging (`.nuspec`, `Release-NuGetPackage` scripts) and README.
+
 
 
 
