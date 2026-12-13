@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.8] - 2026-12-13
+
+### Changed
+
+- Bump shared MaksIT library dependencies.
+
+
 ## [1.3.7] - 2026-12-09
 
 ### Changed
@@ -186,6 +193,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Exec operations: create, start, inspect.
 - Image operations: pull, tag.
 - NuGet packaging (`.nuspec`, `Release-NuGetPackage` scripts) and README.
+
 
 
 
